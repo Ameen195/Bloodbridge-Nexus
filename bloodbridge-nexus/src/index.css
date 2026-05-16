@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-blood-50: #fff1f2;
+  --color-blood-100: #ffe4e6;
+  --color-blood-200: #fecdd3;
+  --color-blood-300: #fda4af;
+  --color-blood-400: #fb7185;
+  --color-blood-500: #f43f5e;
+  --color-blood-600: #e11d48;
+  --color-blood-700: #be123c;
+  --color-blood-800: #9f1239;
+  --color-blood-900: #881337;
+  --color-blood-950: #4c0519;
+
+  --color-nexus-50: #f0fdfa;
+  --color-nexus-100: #ccfbf1;
+  --color-nexus-200: #99f6e4;
+  --color-nexus-300: #5eead4;
+  --color-nexus-400: #2dd4bf;
+  --color-nexus-500: #14b8a6;
+  --color-nexus-600: #0d9488;
+  --color-nexus-700: #0f766e;
+  --color-nexus-800: #115e59;
+  --color-nexus-900: #134e4a;
+  --color-nexus-950: #042f2e;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-[#050505] text-slate-200 antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-white;
+  }
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+.card-dark {
+  @apply bg-white/5 border border-white/10 rounded-2xl transition-all hover:bg-white/10;
+}
+
+.data-grid {
+  background-image: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}

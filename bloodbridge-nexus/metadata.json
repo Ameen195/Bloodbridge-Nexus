@@ -1,0 +1,6 @@
+{
+  "name": "BloodBridge Nexus",
+  "description": "AI-powered care coordination for Thalassemia patients and blood donors. Transforming blood care from transactional to relationship-driven through predictive intelligence and emotional continuity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
